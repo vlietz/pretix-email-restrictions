@@ -1,3 +1,5 @@
+> **Archived (December 2026).** This plugin is no longer maintained here; development continues in a private monorepo. The code stays available as it is.
+
 # pretix-email-restrictions
 
 A [pretix](https://pretix.eu) plugin that limits how often a given email address can be used when ordering tickets for an event.
